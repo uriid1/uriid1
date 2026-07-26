@@ -82,12 +82,6 @@
  - **Itch.io**: https://microvolnovka.itch.io
  - **GitVerse**: https://gitverse.ru/uriid1
 
-## Статистика
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uriid1&theme=2077)
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=uriid1&theme=2077)
-![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=uriid1&theme=2077)
-
 <h3>Things I code with</h3>
 
 ![Lua](https://img.shields.io/badge/lua-%232C2D72?style=for-the-badge&logo=lua&logoColor=white)
